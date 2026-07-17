@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Hamza Javed
 
-<!--
-**hamzajavedgujjar/hamzajavedgujjar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+- 🚀 Programmer
+- 🔥 Firebase App Developer
+- 📱 Android App Developer
+- 🎨 UI/UX Designer
+- 🔧 Mobile Software & Hardware
+- 🛡️ Cybersecurity Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+- Python
+- JavaScript
+- Firebase
+- HTML
+- CSS
+- Git & GitHub
+
+## 🎯 Current Focus
+
+- Building Modern Apps
+- Learning Advanced Cybersecurity
+- Creating Useful Projects
+
+> "Code. Create. Secure. Repeat."

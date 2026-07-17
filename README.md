@@ -1,27 +1,48 @@
-# 👋 Hi, I'm Hamza Javed
+<h1 align="center">
+  Hi 👋, I'm Hamza Javed Gujjar
+</h1>
 
-## 💻 About Me
+<h3 align="center">
+  Developer | Programmer | Tech Enthusiast
+</h3>
 
-- 🚀 Programmer
-- 🔥 Firebase App Developer
-- 📱 Android App Developer
-- 🎨 UI/UX Designer
-- 🔧 Mobile Software & Hardware
-- 🛡️ Cybersecurity Enthusiast
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hamzajavedgujjar&color=ff69b4" />
+</p>
 
-## 🛠 Tech Stack
+---
 
-- Python
-- JavaScript
-- Firebase
-- HTML
-- CSS
-- Git & GitHub
+## 💫 About Me
 
-## 🎯 Current Focus
+- 🔭 I’m working on coding projects
+- 🌱 I’m learning new technologies
+- 💻 Passionate about software development
+- ⚡ Love building and exploring new things
 
-- Building Modern Apps
-- Learning Advanced Cybersecurity
-- Creating Useful Projects
+---
 
-> "Code. Create. Secure. Repeat."
+## 🛠️ Languages & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=hamzajavedgujjar&show_icons=true&theme=radical" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hamzajavedgujjar&theme=radical" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/output/github-contribution-grid-snake.svg" />
+</p>

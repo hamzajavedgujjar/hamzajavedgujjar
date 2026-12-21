@@ -1,48 +1,41 @@
-<h1 align="center">
-  Hi 👋, I'm Hamza Javed Gujjar
-</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal-mobile.webp">
+  <img width="100%" src="./assets/terminal.webp" alt="Hamza Javed Gujjar. Python code types out a rotation formula beside a spinning green 3D cube.">
+</picture>
 
-<h3 align="center">
-  Developer | Programmer | Tech Enthusiast
-</h3>
+I’m **Hamza Javed Gujjar**. I build 3D interfaces for the web and write Python and Bash scripts for Linux. My latest experiment turns terminal text into a 3D display.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hamzajavedgujjar&color=ff69b4" />
-</p>
+### `~/projects`
 
----
+**[Terminal Cube](./cube.py)** · Python  
+The four lines in my banner rotate a point. Run the full script to see the cube spin in your terminal.
 
-## 💫 About Me
+<details>
+<summary><b>Run it in Termux or Kali Linux</b></summary>
 
-- 🔭 I’m working on coding projects
-- 🌱 I’m learning new technologies
-- 💻 Passionate about software development
-- ⚡ Love building and exploring new things
+With Git, Bash and Python 3 installed, run the following commands.
 
----
+```bash
+git clone --depth 1 https://github.com/hamzajavedgujjar/hamzajavedgujjar.git
+cd hamzajavedgujjar
+bash profile.sh --cube
+```
 
-## 🛠️ Languages & Tools
+Press **Ctrl+C** to exit. Run `python3 cube.py --still` for one frame or `bash profile.sh` for my terminal profile.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github,vscode" />
-</p>
+</details>
 
----
+**[3D Product Viewer](https://github.com/hamzajavedgujjar/ecommerce-3d-ai)** · React and Three.js  
+Spin a product through 360° and zoom in for a closer look.
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hamzajavedgujjar&show_icons=true&theme=radical" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hamzajavedgujjar&theme=radical" />
-</p>
-
----
-
-## 🐍 Contribution Snake
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/tools.png">
+  <img width="100%" src="./assets/tools.webp" alt="My toolkit includes Python, Bash, Git, HTML, CSS, JavaScript, React, Node.js and VS Code.">
+</picture>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/output/github-contribution-grid-snake.svg" />
+  <a href="https://github.com/hamzajavedgujjar?tab=repositories"><b>All repositories</b></a> &nbsp; · &nbsp;
+  <a href="./profile.sh">Bash source</a> &nbsp; · &nbsp;
+  <a href="https://github.com/hamzajavedgujjar/hamzajavedgujjar/commits/main">Commits</a>
 </p>

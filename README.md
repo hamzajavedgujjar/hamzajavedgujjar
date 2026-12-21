@@ -1,18 +1,29 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal.png">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal-mobile.webp">
-  <img width="100%" src="./assets/terminal.webp" alt="Hamza Javed Gujjar. Python code types out a rotation formula beside a spinning green 3D cube.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal.png?v=2">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal-mobile.webp?v=2">
+    <img width="100%" src="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/terminal.webp?v=2" alt="Hamza Javed Gujjar. Lines of Python appear beside a rotating 3D cube surrounded by neon light trails.">
+  </picture>
+</p>
 
-I’m **Hamza Javed Gujjar**. I build 3D interfaces for the web and write Python and Bash scripts for Linux. My latest experiment turns terminal text into a 3D display.
+<p align="center">
+  <a href="./cube.py"><img width="100%" src="./assets/cube.png" alt="01. Terminal Cube. Open the Python source for the rotating ASCII cube in Termux or Kali Linux."></a><br>
+  <a href="https://github.com/hamzajavedgujjar/ecommerce-3d-ai"><img width="100%" src="./assets/viewer.png" alt="02. Explore the 3D product viewer built with React and Three.js."></a>
+</p>
 
-### `~/projects`
-
-**[Terminal Cube](./cube.py)** · Python  
-The four lines in my banner rotate a point. Run the full script to see the cube spin in your terminal.
+<p align="center">
+  <a href="./profile.sh">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/tools.png?v=2">
+      <img width="100%" src="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/tools.webp?v=2" alt="Open my Bash profile. My toolkit includes Python, Bash, Git, HTML, CSS, JavaScript, React, Node.js and VS Code.">
+    </picture>
+  </a>
+</p>
 
 <details>
-<summary><b>Run it in Termux or Kali Linux</b></summary>
+<summary><b>Run the 3D cube in Termux or Kali Linux</b></summary>
+
+I’m Hamza Javed Gujjar. I build 3D interfaces for the web and write Python and Bash scripts for Linux. The four lines in the banner rotate a point. The full Python script uses that same math to draw a spinning cube with terminal characters.
 
 With Git, Bash and Python 3 installed, run the following commands.
 
@@ -22,20 +33,12 @@ cd hamzajavedgujjar
 bash profile.sh --cube
 ```
 
-Press **Ctrl+C** to exit. Run `python3 cube.py --still` for one frame or `bash profile.sh` for my terminal profile.
+Press **Ctrl+C** to exit. Run `python3 cube.py --still` for a single frame or `bash profile.sh` for my terminal profile.
 
 </details>
 
-**[3D Product Viewer](https://github.com/hamzajavedgujjar/ecommerce-3d-ai)** · React and Three.js  
-Spin a product through 360° and zoom in for a closer look.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/hamzajavedgujjar/hamzajavedgujjar/main/assets/tools.png">
-  <img width="100%" src="./assets/tools.webp" alt="My toolkit includes Python, Bash, Git, HTML, CSS, JavaScript, React, Node.js and VS Code.">
-</picture>
-
 <p align="center">
   <a href="https://github.com/hamzajavedgujjar?tab=repositories"><b>All repositories</b></a> &nbsp; · &nbsp;
-  <a href="./profile.sh">Bash source</a> &nbsp; · &nbsp;
-  <a href="https://github.com/hamzajavedgujjar/hamzajavedgujjar/commits/main">Commits</a>
+  <a href="./cube.py">Python</a> &nbsp; · &nbsp;
+  <a href="./profile.sh">Bash</a>
 </p>
